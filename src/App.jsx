@@ -1,12 +1,9 @@
-import Game from "./components/Board";
+import Game from "./components/Game";
 
 function App() {
   return (
-    <div>
-      <Game></Game>
-    </div>
-
+      <Game />
   );
 }
 
-export default App
+export default App;
